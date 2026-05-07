@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<form>
+    <label name="afip_country" />
+    <field name="afip_country" />
+    <label name="vat_number" />
+    <field name="vat_number" />
+    <label name="type_code" />
+    <field name="type_code" />
+</form>

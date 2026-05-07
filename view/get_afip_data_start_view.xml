@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<form col="2">
+    <label name="name"/>
+    <field name="name"/>
+    <label name="direccion"/>
+    <field name="direccion"/>
+    <label name="localidad"/>
+    <field name="localidad"/>
+    <label name="codigo_postal"/>
+    <field name="codigo_postal"/>
+    <label name="fecha_inscripcion"/>
+    <field name="fecha_inscripcion"/>
+    <label name="estado"/>
+    <field name="estado"/>
+    <label name="primary_activity_code"/>
+    <field name="primary_activity_code" xexpand="0"/>
+    <label name="secondary_activity_code"/>
+    <field name="secondary_activity_code" xexpand="0"/>
+</form>
